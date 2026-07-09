@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project-specific large data directories
+SRK unseen/
+SV Label Data/
+SV data/
+SV-split/
+grey/
+output_result/
+selective_individual_output_v15_balanced_edges/
+test/
+
+# Archive files
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Model checkpoints / Serialized models
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# Data sheets / Inference outputs
+*.xlsx
+*.csv
